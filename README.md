@@ -2,7 +2,7 @@
 
 A responsive task management dashboard built with React, Redux, and Tailwind CSS. This application allows users to manage tasks across different stages, set priorities, and persist their data using local storage.
 
-**Live Demo URL:** [**Your Deployed Link Will Go Here**](https://)
+**Live Demo URL:(https://creative-upaay-assesment.vercel.app/)
 
 ---
 
